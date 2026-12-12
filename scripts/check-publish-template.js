@@ -94,6 +94,11 @@ check('the call to action matches the live articles', () => {
   assert.ok(html.includes('.article-body a.btn-primary{color:var(--obsidian)}'), 'dark text on the gold button');
 });
 
+check('the footer links to the Galami Group site, like every other page', () => {
+  const copy = (html.match(/<p class="footer-copy">[\s\S]*?<\/p>/) || [''])[0];
+  assert.ok(copy.includes('<a href="https://galami.com" style="color:inherit">Part of the Galami Group</a>'), 'group link missing from the footer');
+});
+
 check('no return figures anywhere in the template', () => {
   const page = buildArticlePage({ title: 'T', slug: 't', content_html: '' });
   const text = page.replace(/<style>[\s\S]*?<\/style>/i, '').replace(/<[^>]*>/g, ' ');

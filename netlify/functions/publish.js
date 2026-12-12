@@ -288,7 +288,7 @@ footer{background:var(--deep);padding:4rem 5% 2.5rem;border-top:1px solid var(--
     </div>
   </div>
   <div class="footer-bottom">
-    <p class="footer-copy">© ${new Date().getFullYear()} Galami FZCO Dubai. All rights reserved.</p>
+    <p class="footer-copy">© ${new Date().getFullYear()} Galami FZCO Dubai. All rights reserved. · <a href="https://galami.com" style="color:inherit">Part of the Galami Group</a></p>
     <div style="display:flex;gap:1.5rem;">
       <a href="/privacy.html" style="font-size:0.65rem;color:var(--ash);text-decoration:none;">Privacy</a>
       <a href="/risk.html" style="font-size:0.65rem;color:var(--ash);text-decoration:none;">Risk Disclosure</a>
